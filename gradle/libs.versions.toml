@@ -9,8 +9,8 @@ junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.r
 assertj = { group = "org.assertj", name = "assertj-core", version = "3.27.7" }
 
 [plugins]
-release = { id = "com.bakdata.release", version = "2.2.1" }
-sonar = { id = "com.bakdata.sonar", version = "2.2.1" }
-sonatype = { id = "com.bakdata.sonatype", version = "2.2.1" }
+release = { id = "com.bakdata.release", version = "2.2.2" }
+sonar = { id = "com.bakdata.sonar", version = "2.2.2" }
+sonatype = { id = "com.bakdata.sonatype", version = "2.2.2" }
 dokka = { id = "org.jetbrains.dokka-javadoc", version = "2.3.0" }
 plugin-publish = { id = "com.gradle.plugin-publish", version = "2.2.1" }
